@@ -1,0 +1,107 @@
+* { box-sizing: border-box }
+
+body {
+  margin: 0;
+  font: 16px/1.5 Arial, sans-serif;
+  color: #243448;
+  background: #f3f5f8;
+}
+
+h1, h2, p { margin: 0 }
+h1 { font-size: 28px }
+h2 { font-size: 21px }
+
+.wrap {
+  width: 94%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+header {
+  background: #243b57;
+  color: white;
+  padding: 16px 0;
+}
+
+.bar, nav, .title, .caption, .actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.bar span { margin-left: auto }
+nav a { color: white; text-decoration: none }
+nav a:hover, nav [aria-current] { text-decoration: underline }
+.title, .caption { justify-content: space-between }
+
+main.wrap, form {
+  display: grid;
+  grid-template-columns: 100%;
+  gap: 18px;
+}
+
+main.wrap { padding: 32px 0 }
+
+.panel {
+  background: white;
+  border: 1px solid #d5dce4;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.login {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.login form { width: min(100%, 420px) }
+.login p { color: #536274 }
+.fields { display: grid; gap: 16px }
+
+input, select, textarea {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #abb8c6;
+  border-radius: 4px;
+}
+
+textarea { resize: vertical }
+.caption + textarea { margin-top: -10px }
+
+button {
+  background: #245ca5;
+  color: white;
+  font: inherit;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+button:enabled:hover { text-decoration: underline }
+.secondary, button:disabled { background: #e6ebf1; color: #344355 }
+button:disabled { cursor: not-allowed }
+.voice { display: flex; align-items: center; gap: 8px; font-size: 14px }
+.danger { background: #ab3030 }
+p[role="alert"] { color: #ae2222 }
+
+.scroll { overflow: auto; padding: 0 }
+table { width: 100%; border-collapse: collapse }
+th, td { padding: 14px; text-align: left; border-bottom: 1px solid #d5dce4 }
+th { background: #e6ebf1 }
+tr[class] { cursor: pointer }
+tr[class]:hover { background: #f2f7fc }
+tr.active, tr.active:hover { background: #dcecff }
+.link { background: none; color: #245ca5; padding: 0; text-align: left }
+.summary { min-width: 160px; overflow-wrap: anywhere }
+.badge { white-space: nowrap }
+
+@media (min-width: 720px) {
+  .fields { grid-template-columns: 1fr 1fr }
+}
