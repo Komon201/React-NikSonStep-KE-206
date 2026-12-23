@@ -1,0 +1,25 @@
+.login .blueprint {
+  padding: 40px clamp(28px, 4vw, 50px);
+}
+
+.blueprint .project-info {
+  margin: 36px 0;
+  padding-top: 30px;
+  border-top: 1px solid #ffffff50;
+  font-size: clamp(17px, 1.5vw, 20px);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.project-info p + p { margin-top: 24px; }
+.project-variant { margin-top: auto; font-size: 16px; font-weight: 600; }
+
+@media (max-width: 760px) {
+  .login .blueprint { padding: 24px 6%; }
+  .login .blueprint .logo { max-width: none; }
+  .login .blueprint h1 { font-size: clamp(21px, 6vw, 28px); margin-top: 18px; }
+  .blueprint .project-info { margin: 16px 0; padding-top: 14px; font-size: 15px; }
+  .project-info p + p { margin-top: 12px; }
+  .project-variant { font-size: 14px; }
+  .login .entry { padding-top: 30px; }
+}
